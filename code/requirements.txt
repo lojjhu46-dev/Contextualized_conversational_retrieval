@@ -1,0 +1,14 @@
+# RAG 问答 API 依赖
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.6
+langchain>=1.0
+langchain-community>=0.4
+langchain-openai>=0.3
+chromadb>=1.5
+pypdf>=4.0
+sentence-transformers>=3.0
+python-dotenv>=1.0
+pydantic-settings>=2.0
+redis>=5.0
+rank-bm25>=0.2.2
